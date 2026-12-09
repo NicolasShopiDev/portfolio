@@ -1,5 +1,20 @@
 # Radar de preguntas
 
+## 2026-12-09 · Límite de 50 elementos en listas de Liquid
+
+**Elegida:** mi lista de metaobjects tiene más de 50 entradas y el bucle de Liquid solo pinta 50, ¿por qué y cómo lo arreglo?
+- Dónde: [How can I access more than 50 metaobjects referenced to a product metafield?](https://community.shopify.dev/t/liquid-how-can-i-access-more-than-50-metaobjects-referenced-to-a-product-metafield/34188) (12-05-2026), la [prueba de paginate del 10-10-2026](https://community.shopify.dev/t/paginate-on-a-list-metaobject-reference-metafield-works-for-the-custom-namespace-but-returns-only-the-first-50-for-app/38496) y los hilos antiguos [195528](https://community.shopify.com/t/using-metaobjects-cannot-access-more-than-50-entries-in-theme/195528) y [271343](https://community.shopify.com/t/outputting-list-product-reference-limitation-50/271343). La misma duda se repite desde 2023.
+- Hueco: la búsqueda en castellano no devuelve nada propio, solo los hilos en inglés y la documentación. Los hilos se contradicen (paginate, dividir en metafields, JS) y ninguno explica que paginate falló en una lista del espacio `$app` según una prueba pública, ni que `size` devuelve el total para diagnosticar.
+- Artículo: ES `liquid-solo-muestra-50-metaobjects-shopify`; EN `shopify-liquid-only-shows-50-metaobjects`, mismo pair. Rama `borrador-2026-12-09-liquid-limite-50-metaobjects`, ambos con `draft: true`.
+- Comprobado el 09-12-2026 en https://shopify.dev/docs/apps/build/metaobjects/metaobject-limits y https://shopify.dev/docs/apps/build/metafields/metafield-limits y la guía de rendimiento de metafields: 50 sin paginate, 250 por página con paginate, 1.000 entradas únicas por tipo y página, listas de metaobjects hasta 1.024. El caso `$app` es una prueba de un tercero (staff de Shopify la anotó el 15-10), no reproducida por mí; el código es ilustrativo y no se ha ejecutado en una tienda.
+
+**Descartadas:**
+- Metafields de mercado vacíos en Liquid (6-2-2026): [hilo](https://community.shopify.dev/t/market-metafields-returning-empty-in-liquid-since-today-feb-6-2026/29397); era una incidencia ya corregida, sin utilidad hoy.
+- Descuento B2B sobre precio base y no sobre el precio de mercado: [hilo 580134](https://community.shopify.com/t/b2b-discounts-market-specific-pricing/580134); sin documentación oficial que confirme el comportamiento y se solapa con `precio-incorrecto-shopify-b2b`.
+- IVA incluido coherente en Markets y deducción B2B: [hilo 723614](https://community.shopify.com/t/shopify-markets-consistent-eu-vat-inclusive-pricing-and-b2b-vat-deduction-api-decimal-precision-limitation/723614), reciente pero cubierto en gran parte por `precios-sin-iva-shopify-b2b`.
+
+**Nota:** BLOG.md describe ahora una publicación directa de dos temas al día; esta ejecución sigue la tarea programada (un borrador, sin push a master). Reddit no es accesible para el buscador.
+
 ## 2026-11-27 · Reposición recurrente y composición de packs
 
 **Elegida 1:** ¿cómo detectar a un mayorista que deja de repetir compra sin confundir temporada, sede o solicitudes pendientes?
