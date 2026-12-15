@@ -1,5 +1,18 @@
 # Radar de preguntas
 
+## 2026-12-15 · Precios ocultos que siguen en el código
+
+**Elegida:** ¿cómo oculto los precios a quien no tiene cuenta B2B, y por qué siguen saliendo en el código fuente?
+- Dónde: [Shopify Exposing Gated B2B Pricing to Google](https://community.shopify.com/t/shopify-exposing-gated-b2b-pricing-to-google/622359) (12-05-2026, sin resolver, el autor apunta a un bloque `web-pixels-manager-setup`; afirmación no reproducida) y [How do I hide prices of products in my Shopify shop so that guests cannot see them?](https://community.shopify.com/t/how-do-i-hide-prices-of-products-in-my-shopify-shop-so-that-guests-cannot-see-them/607556) (13-04-2026, sin solución marcada).
+- Hueco: en español salen fichas de apps (Milople, Wholesale Lock Manager, Talon) y guías de apps; ninguna separa lo que se ve, el HTML, el JSON-LD y los endpoints, ni explica que el precio mayorista debe vivir en un catálogo y no en el precio de variante.
+- Comprobado el 15-12-2026: ajuste "Restrict access to B2B customers only" y sus límites (ayuda de B2B), patrón `customer.b2b?` (guía de temas B2B), Ajax API de producto con campos de precio. Sin confirmar: planes del ajuste, si `.js` respeta precios B2B, si el precio sale en `web-pixels-manager-setup`.
+- Artículo: `ocultar-precios-shopify-b2b` (rama `borrador-2026-12-15-ocultar-precios-shopify-b2b`). Solo en español por ahora; BLOG.md exige pareja en inglés para publicar.
+
+**Descartadas:**
+- Límite de 50 metaobjects en Liquid: ya hay borrador del 09-12.
+- Mercados + B2B y precio por ubicación: la documentación consultada no resuelve qué moneda gana; sin verificar.
+- Errores de Functions en checkout (community.shopify.dev): casos sueltos, sin patrón repetido.
+
 ## 2026-11-27 · Reposición recurrente y composición de packs
 
 **Elegida 1:** ¿cómo detectar a un mayorista que deja de repetir compra sin confundir temporada, sede o solicitudes pendientes?
