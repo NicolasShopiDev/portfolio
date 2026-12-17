@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-17 · Devoluciones en cuenta y moneda de checkout
+
+- La duda sobre el botón sale de https://community.shopify.com/t/customer-account-ux-issue-return-button-not-visible-for-single-order-customers/418877/1. La configuración por mercado publicada en noviembre aporta contexto actual. Comprobados el 17-12-2026 los requisitos, reglas, funciones B2B y límites de mercado en las fuentes oficiales enlazadas en el artículo. Aportación propia: prueba desde el acceso real del comprador, por línea y por mercado. Distinto del post sobre migrar cuentas heredadas.
+- La duda sobre moneda aparece en https://community.shopify.com/t/feature-request-let-customers-choose-their-payment-currency-at-checkout/704209 y el caso reciente de tarifa en https://community.shopify.com/t/shipping-zones-not-showing-correctly/733274. Comprobadas el 17-12-2026 las restricciones y condiciones del procesador en la ayuda de Shopify. Aportación propia: comparar destino y método en pruebas separadas y guardar códigos de moneda. Distinto de tarifa ausente y precio de catálogo B2B.
+- Descartados el análisis jurídico de devoluciones y la atribución de la tarifa del foro al tipo de cambio. Ejemplos hipotéticos. La revisión móvil cubrió estructura y contenido. El entorno no ofreció navegador para inspección visual.
+
 ## 2026-11-27 · Reposición recurrente y composición de packs
 
 **Elegida 1:** ¿cómo detectar a un mayorista que deja de repetir compra sin confundir temporada, sede o solicitudes pendientes?

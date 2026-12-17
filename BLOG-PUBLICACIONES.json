@@ -416,5 +416,33 @@
     "pair": "stock-packs-shopify-bundles",
     "title": "You sold a bundle... who deducts the pieces inside?",
     "date": "2026-11-27"
+  },
+  {
+    "lang": "es",
+    "slug": "faltan-devoluciones-cuenta-shopify",
+    "pair": "devoluciones-autoservicio-shopify",
+    "title": "El cliente encuentra su pedido… ¿y el botón de devolución?",
+    "date": "2026-12-17"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-return-button-missing",
+    "pair": "devoluciones-autoservicio-shopify",
+    "title": "The customer found their order. Where’s the return button?",
+    "date": "2026-12-17"
+  },
+  {
+    "lang": "es",
+    "slug": "moneda-cambia-checkout-shopify",
+    "pair": "moneda-cambia-checkout-shopify",
+    "title": "El carrito estaba en euros… ¿por qué cambió la moneda?",
+    "date": "2026-12-17"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-checkout-currency-changes",
+    "pair": "moneda-cambia-checkout-shopify",
+    "title": "The cart was in euros. Why did the currency change?",
+    "date": "2026-12-17"
   }
 ]
