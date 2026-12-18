@@ -444,5 +444,33 @@
     "pair": "moneda-cambia-checkout-shopify",
     "title": "The cart was in euros. Why did the currency change?",
     "date": "2026-12-17"
+  },
+  {
+    "lang": "es",
+    "slug": "producto-no-aparece-mercado-shopify",
+    "pair": "producto-mercado-shopify",
+    "title": "En España se ve. ¿Por qué desaparece el producto al cambiar de país?",
+    "date": "2026-12-18"
+  },
+  {
+    "lang": "en",
+    "slug": "product-missing-shopify-market",
+    "pair": "producto-mercado-shopify",
+    "title": "The product shows in Spain. Where did it go when I switched countries?",
+    "date": "2026-12-18"
+  },
+  {
+    "lang": "es",
+    "slug": "resenas-no-aparecen-migracion-shopify",
+    "pair": "resenas-migracion-shopify",
+    "title": "Importaste las reseñas. ¿Por qué la ficha sigue vacía?",
+    "date": "2026-12-18"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-reviews-missing-after-migration",
+    "pair": "resenas-migracion-shopify",
+    "title": "You imported the reviews. Why is the product page still empty?",
+    "date": "2026-12-18"
   }
 ]

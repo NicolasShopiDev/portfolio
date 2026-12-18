@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-18 · Visibilidad por mercado y reseñas tras una migración
+
+- Pregunta sobre productos que desaparecen según el país: https://community.shopify.com/t/make-products-availble-for-customers-in-countries-that-we-dont-ship-to/629794 . Contrastados el 18-12-2026 estado, publicación, catálogos, herencia y requisitos por plan en las fuentes oficiales de Shopify enlazadas. Aportación: comparación de la misma ficha y colección entre dos contextos, con producto de control. Descartada la explicación por inventario o moneda sin reproducir el síntoma.
+- Pregunta sobre estrellas ausentes en ficha: https://community.shopify.com/t/judge-me-stars-review-not-moving-into-my-products-information/404505 . Contrastadas el 18-12-2026 las guías oficiales de importación de Shopify y de Judge.me, incluido el plan gratuito del flujo de traslado entre tiendas, la asignación y el widget. Aportación: reconciliación por ficha desde importación hasta plantilla. Descartadas la generalización a otras apps y la promesa de conservar verificación.
+- Ejemplos hipotéticos. Revisión móvil de contenido y estructura. El entorno no ofreció navegador para una revisión visual.
+
 ## 2026-12-17 · Devoluciones en cuenta y moneda de checkout
 
 - La duda sobre el botón sale de https://community.shopify.com/t/customer-account-ux-issue-return-button-not-visible-for-single-order-customers/418877/1. La configuración por mercado publicada en noviembre aporta contexto actual. Comprobados el 17-12-2026 los requisitos, reglas, funciones B2B y límites de mercado en las fuentes oficiales enlazadas en el artículo. Aportación propia: prueba desde el acceso real del comprador, por línea y por mercado. Distinto del post sobre migrar cuentas heredadas.
