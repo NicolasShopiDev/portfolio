@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-19 · Envío gratis tras un cupón y tarjetas regalo migradas
+
+- Consulta de comercio: https://community.shopify.com/t/how-can-i-avoid-this-embarassing-and-bizarre-situation-at-the-checkout/339407 . Verificados el 19-12-2026 el mínimo de descuentos de envío, las combinaciones y las tarifas por importe en la documentación oficial enlazada. Aportación: separar tarifa y descuento y probar el límite con tres cestas. Descartada una fórmula única para todas las apps y tarifas. Distinto del artículo sobre descuentos excluidos para mayoristas.
+- Consulta de comercio: https://community.shopify.com/t/how-to-transfer-gift-cards-between-stores/80405 . Contrastados el 19-12-2026 los límites de duplicación, exportación y emisión en Shopify. Aportación: conciliación del saldo y ensayo de canje antes del corte. Descartadas la promesa de conservar códigos y las recomendaciones sobre caducidad legal.
+- Ejemplos hipotéticos. La revisión móvil cubrió contenido y estructura. El entorno no ofreció navegador para inspección visual.
+
 ## 2026-12-18 · Visibilidad por mercado y reseñas tras una migración
 
 - Pregunta sobre productos que desaparecen según el país: https://community.shopify.com/t/make-products-availble-for-customers-in-countries-that-we-dont-ship-to/629794 . Contrastados el 18-12-2026 estado, publicación, catálogos, herencia y requisitos por plan en las fuentes oficiales de Shopify enlazadas. Aportación: comparación de la misma ficha y colección entre dos contextos, con producto de control. Descartada la explicación por inventario o moneda sin reproducir el síntoma.

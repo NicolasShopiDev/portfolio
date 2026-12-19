@@ -472,5 +472,33 @@
     "pair": "resenas-migracion-shopify",
     "title": "You imported the reviews. Why is the product page still empty?",
     "date": "2026-12-18"
+  },
+  {
+    "lang": "es",
+    "slug": "envio-gratis-desaparece-cupon-shopify",
+    "pair": "envio-gratis-cupon",
+    "title": "El cupón funciona. ¿Por qué vuelve a cobrarse el envío?",
+    "date": "2026-12-19"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-free-shipping-disappears-after-discount",
+    "pair": "envio-gratis-cupon",
+    "title": "The coupon works. Why am I paying for shipping again?",
+    "date": "2026-12-19"
+  },
+  {
+    "lang": "es",
+    "slug": "migrar-saldo-tarjetas-regalo-shopify",
+    "pair": "saldo-tarjetas-regalo-migracion",
+    "title": "La tarjeta regalo ya está en la tienda nueva. ¿Y el saldo?",
+    "date": "2026-12-19"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-gift-card-balances-store-migration",
+    "pair": "saldo-tarjetas-regalo-migracion",
+    "title": "The gift card is in the new store. What about the balance?",
+    "date": "2026-12-19"
   }
 ]
