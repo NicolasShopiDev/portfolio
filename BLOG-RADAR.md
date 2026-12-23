@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-23 · Ediciones de pedido e indexación
+
+- Pregunta real revisada: https://community.shopify.com/t/order-edits-in-shopify-admin-show-no-warning-that-changes-wont-sync-to-printify/665792 . Verificada el 23-12-2026 la advertencia oficial de Shopify sobre apps que no reconocen ediciones. El texto evita diagnosticar Printify de forma universal y propone comparar líneas antes/después, estado de preparación y responsable. Distinto del diagnóstico general de errores ERP.
+- Pregunta real revisada: https://community.shopify.com/t/google-indexing-anomalies-some-pages-indexed-others-ignored-despite-clean-structure/687714 . Contrastados el 23-12-2026 el informe de indexación, inspección de URL, solicitud de rastreo y sitemap en Google y Shopify. Aportación: elegir una URL importante, comparar versión rastreada y actual, registrar una corrección. Distinto de crear páginas para filtros. Descartadas la garantía de indexación y la atribución de causa a un fallo de sitemap no confirmado.
+- Sin volúmenes o pruebas inventados. Ejemplos y ensayos hipotéticos. Sin navegadores en el inventario CUA, revisión móvil limitada a lectura y estructura existente. Sin cambios en plantilla.
+
 ## 2026-12-19 · Envío gratis tras un cupón y tarjetas regalo migradas
 
 - Consulta de comercio: https://community.shopify.com/t/how-can-i-avoid-this-embarassing-and-bizarre-situation-at-the-checkout/339407 . Verificados el 19-12-2026 el mínimo de descuentos de envío, las combinaciones y las tarifas por importe en la documentación oficial enlazada. Aportación: separar tarifa y descuento y probar el límite con tres cestas. Descartada una fórmula única para todas las apps y tarifas. Distinto del artículo sobre descuentos excluidos para mayoristas.

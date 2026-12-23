@@ -500,5 +500,33 @@
     "pair": "saldo-tarjetas-regalo-migracion",
     "title": "The gift card is in the new store. What about the balance?",
     "date": "2026-12-19"
+  },
+  {
+    "lang": "es",
+    "slug": "editar-pedido-no-actualiza-almacen-shopify",
+    "pair": "edicion-pedido-almacen",
+    "title": "Cambiaste el pedido en Shopify. ¿El almacén se ha enterado?",
+    "date": "2026-12-23"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-order-edit-fulfillment-not-updated",
+    "pair": "edicion-pedido-almacen",
+    "title": "You edited the Shopify order. Did the warehouse hear about it?",
+    "date": "2026-12-23"
+  },
+  {
+    "lang": "es",
+    "slug": "rastreada-sin-indexar-shopify",
+    "pair": "rastreada-sin-indexar",
+    "title": "Google ha rastreado tu ficha. ¿Por qué sigue sin indexarla?",
+    "date": "2026-12-23"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-crawled-currently-not-indexed",
+    "pair": "rastreada-sin-indexar",
+    "title": "Google crawled your product page. Why is it still missing?",
+    "date": "2026-12-23"
   }
 ]
