@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-25 · Comprar ahora y filtros ausentes
+
+- Pregunta con intervenciones de 2026: https://community.shopify.com/t/cart-attributes-empty-when-using-buy-it-now-button/578680 . Verificados el 25-12-2026 los botones que saltan carrito, la incompatibilidad con atributos de carrito y las opciones de presencia por plantilla en la ayuda oficial de Shopify enlazada. Aportación: seguir un dato desde captura hasta preparación por dos recorridos, incluyendo coste si lo hay. Descartados los parches de foro sin probar y la afirmación de que cambiar de tipo de dato resolverá cualquier app.
+- Pregunta real de abril de 2026: https://community.shopify.com/t/search-discovery-is-not-showing-in-all-collections-in-the-horizon-3-1-0-theme/615128 . Contrastados el 25-12-2026 requisitos y límites de Search & Discovery en https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-filters . Aportación: localizar panel/filtro/valor ausente, comparar una colección de control y revisar contexto de moneda. Distinto del post sobre si crear URLs SEO por filtro. Sin mediciones, casos o demanda inventados.
+- Fecha local Berlín 25-12-2026 para el disparo UTC del 24-12-2026 a las 23:25. Ejemplos y ensayos hipotéticos. CUA sin navegador automatizable. Revisión móvil limitada a lectura y estructura existente, sin captura visual nueva. No se modifican plantillas.
+
 ## 2026-12-23 · Ediciones de pedido e indexación
 
 - Pregunta real revisada: https://community.shopify.com/t/order-edits-in-shopify-admin-show-no-warning-that-changes-wont-sync-to-printify/665792 . Verificada el 23-12-2026 la advertencia oficial de Shopify sobre apps que no reconocen ediciones. El texto evita diagnosticar Printify de forma universal y propone comparar líneas antes/después, estado de preparación y responsable. Distinto del diagnóstico general de errores ERP.

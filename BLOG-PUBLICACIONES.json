@@ -528,5 +528,33 @@
     "pair": "rastreada-sin-indexar",
     "title": "Google crawled your product page. Why is it still missing?",
     "date": "2026-12-23"
+  },
+  {
+    "lang": "es",
+    "slug": "comprar-ahora-pierde-datos-carrito-shopify",
+    "pair": "comprar-ahora-datos-carrito",
+    "title": "El cliente pagó con «Comprar ahora»… ¿dónde quedó la fecha de entrega?",
+    "date": "2026-12-25"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-buy-now-missing-cart-details",
+    "pair": "comprar-ahora-datos-carrito",
+    "title": "They paid with Buy it now… where did the delivery date go?",
+    "date": "2026-12-25"
+  },
+  {
+    "lang": "es",
+    "slug": "filtros-no-aparecen-coleccion-shopify",
+    "pair": "filtros-ausentes-coleccion",
+    "title": "Los filtros funcionan… salvo en esa colección de Shopify",
+    "date": "2026-12-25"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-collection-filters-not-showing",
+    "pair": "filtros-ausentes-coleccion",
+    "title": "The filters work… except on that Shopify collection",
+    "date": "2026-12-25"
   }
 ]
