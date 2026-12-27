@@ -1,5 +1,11 @@
 # Radar de preguntas
 
+## 2026-12-27 · Pedidos comerciales y destinatarios de factura
+
+- Pregunta de comercio: https://community.shopify.com/t/how-can-sales-agents-place-orders-on-a-trade-website/195790 . Antecedente sobre agentes que toman pedidos, sin presentar sus recomendaciones de apps de 2023 como capacidades actuales. Contrastadas el 27-12-2026 las guías oficiales de personal comercial y funciones por plan. Aportación: ensayo de visita con dos sedes, tarea y siguiente decisión. Se conserva la advertencia oficial sobre Analytics, Growth y Home. Sin certificar accesos. Distinto del post sobre permisos del comprador.
+- Pregunta de julio de 2026 revisada completa: https://community.shopify.com/t/cc-customers-accountant-in-order-confirmation-emails/652187 . Contrastadas el 27-12-2026 las guías oficiales de automatizaciones B2B y disponibilidad de Flow. Aportación: determinar mensaje requerido, contacto por sede, responsable de mantenimiento y ensayo de destinatarios. Se menciona la plantilla oficial de factura a varias direcciones sin afirmar que se haya configurado o enviado. Descartada la promesa de CC universal, la equivalencia automática con factura fiscal y recetas de código sin probar.
+- Ejemplos y ensayos hipotéticos. Sin volúmenes o resultados inventados. Revisión móvil limitada a contenido y estructura existente porque CUA no ofreció navegadores. No se modifican plantillas ni se envían mensajes externos.
+
 ## 2026-12-25 · Comprar ahora y filtros ausentes
 
 - Pregunta con intervenciones de 2026: https://community.shopify.com/t/cart-attributes-empty-when-using-buy-it-now-button/578680 . Verificados el 25-12-2026 los botones que saltan carrito, la incompatibilidad con atributos de carrito y las opciones de presencia por plantilla en la ayuda oficial de Shopify enlazada. Aportación: seguir un dato desde captura hasta preparación por dos recorridos, incluyendo coste si lo hay. Descartados los parches de foro sin probar y la afirmación de que cambiar de tipo de dato resolverá cualquier app.

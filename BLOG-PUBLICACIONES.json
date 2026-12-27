@@ -556,5 +556,33 @@
     "pair": "filtros-ausentes-coleccion",
     "title": "The filters work… except on that Shopify collection",
     "date": "2026-12-25"
+  },
+  {
+    "lang": "es",
+    "slug": "comerciales-pedidos-clientes-shopify-b2b",
+    "pair": "comerciales-pedidos-b2b",
+    "title": "Tu comercial toma el pedido. ¿A nombre de qué cliente queda?",
+    "date": "2026-12-27"
+  },
+  {
+    "lang": "en",
+    "slug": "sales-reps-customer-orders-shopify-b2b",
+    "pair": "comerciales-pedidos-b2b",
+    "title": "Your sales rep takes the order. Which customer does it belong to?",
+    "date": "2026-12-27"
+  },
+  {
+    "lang": "es",
+    "slug": "factura-b2b-email-contabilidad-shopify",
+    "pair": "factura-b2b-contabilidad",
+    "title": "Compra uno, paga otro… ¿a quién llega la factura B2B?",
+    "date": "2026-12-27"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-b2b-invoice-accounting-email",
+    "pair": "factura-b2b-contabilidad",
+    "title": "One person orders, another pays… who gets the B2B invoice?",
+    "date": "2026-12-27"
   }
 ]
