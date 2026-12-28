@@ -584,5 +584,33 @@
     "pair": "factura-b2b-contabilidad",
     "title": "One person orders, another pays… who gets the B2B invoice?",
     "date": "2026-12-27"
+  },
+  {
+    "lang": "es",
+    "slug": "fecha-entrega-preparacion-shopify",
+    "pair": "fecha-entrega-preparacion",
+    "title": "Tu checkout promete el lunes… ¿cuándo sale realmente el pedido?",
+    "date": "2026-12-28"
+  },
+  {
+    "lang": "es",
+    "slug": "variante-cambia-imagen-precio-no-shopify",
+    "pair": "variante-datos-desincronizados",
+    "title": "Elige verde, ve azul… ¿qué variante está comprando tu cliente?",
+    "date": "2026-12-28"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-delivery-dates-fulfillment-time",
+    "pair": "fecha-entrega-preparacion",
+    "title": "Checkout promises Monday… when does the order actually leave?",
+    "date": "2026-12-28"
+  },
+  {
+    "lang": "en",
+    "slug": "shopify-variant-image-price-not-updating",
+    "pair": "variante-datos-desincronizados",
+    "title": "They select green and see blue… which variant are they buying?",
+    "date": "2026-12-28"
   }
 ]
